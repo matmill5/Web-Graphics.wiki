@@ -11,5 +11,20 @@ Once rendered, the 3D model was returned from AutoCAD's ReCap Pro, exported into
 
 Finally a simple scene was created, the edited model was loaded, and the default environment was set.  The result was this:
 
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Results</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><img src="https://github.com/matmill5/Web-Graphics/blob/master/HarleyDavidsonSportster.jpg" width="200" height="200"></td>
+            <td><img src="https://github.com/matmill5/Web-Graphics/blob/master/HarleyRenderingScreenGrab.png" width="200" height="200"></td>
+        </tr>
+    </tbody>
+</table>
+
+
 
 
